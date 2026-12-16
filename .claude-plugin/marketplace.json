@@ -27,23 +27,7 @@
     {
       "name": "dotnet-msbuild",
       "source": "./plugins/dotnet-msbuild",
-      "description": "Comprehensive MSBuild and .NET build skills: failure diagnosis, performance optimization, code quality, and modernization.",
-      "mcpServers": {
-        "binlog": {
-          "type": "stdio",
-          "command": "dotnet",
-          "args": [
-            "dnx",
-            "Microsoft.AITools.BinlogMcp",
-            "--yes",
-            "--prerelease"
-          ],
-          "env": {
-            "DOTNET_hostBuilder__reloadConfigOnChange": "false"
-          },
-          "tools": ["*"]
-        }
-      }
+      "description": "Comprehensive MSBuild and .NET build skills: failure diagnosis, performance optimization, code quality, and modernization."
     },
     {
       "name": "dotnet-nuget",
