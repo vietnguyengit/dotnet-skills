@@ -3,7 +3,7 @@
     "command": "dotnet",
     "args": [
       "dnx",
-      "roslyn-language-server",
+      "roslyn-language-server@5.13.0-1.26514.10",
       "--yes",
       "--prerelease",
       "--",
